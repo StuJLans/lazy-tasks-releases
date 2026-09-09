@@ -3,6 +3,32 @@
     <channel>
         <title>IndieGent</title>
         <item>
+            <title>Version 2.7.15</title>
+            <pubDate>Wed, 09 Sep 2026 03:42:01 +0000</pubDate>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>2.7.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h2>IndieGent 2.7.15</h2>
+<p><b>Archive gets one keystroke, with Undo.</b> Every row in Email &mdash; including the ones needing your attention &mdash; now archives directly with <code>e</code>, <code>&#9003;</code>, a hover icon, or a right-click, with a 5-second Undo toast (or <code>&#8984;Z</code>) right behind it.</p>
+<p><b>Agents is where you dispatch from now.</b> A new READY band in the Agents panel lists open issues you can pick, stage, and dispatch without leaving the app.</p>
+<ul>
+    <li><b>One-keystroke Archive with Undo in the Email module</b> &mdash; every row, including the ones needing your attention, now archives directly with <code>e</code>, <code>&#9003;</code>, a hover icon, or a right-click, no more Approve &rarr; Apply round trip. A 5-second Undo toast (or <code>&#8984;Z</code>) follows, and checking several rows lets you archive them all as one batch. The needs-your-attention row's "Draft reply" is now a smaller, deliberate action behind a one-line confirmation, rather than the easiest thing to misclick.</li>
+    <li><b>Sweep cards behave like snapshots, not a backlog</b> &mdash; a new inbox sweep from the same schedule now retires its own earlier still-pending card instead of piling up alongside it. Approving an actionable card now shows what actually happened ("Archived 5 messages") once the dispatched session finishes, rather than a generic "1 session running". A headless run that changes no code but did something real &mdash; <code>pontius apply</code> archiving mail &mdash; now completes visibly, with a durable copy of its summary in Tank's watch.</li>
+    <li><b>Agents is where you dispatch from now</b> &mdash; the Agents panel has a fourth band, READY: the open issues you or nobody owns, five at a time with a door into Projects for the rest. Pick one and it lands on the Agents stage above whatever is running &mdash; the issue's own body as an editable brief, a model, headless / terminal / read-only, a timeout, and one Dispatch. Nothing is sent to GitHub and nothing starts until you press it. The header's yellow "+ Dispatch" button is now an outlined <b>Ask Tank</b> that hands Tank the staged issue already typed.</li>
+    <li><b>Session cards show the PR number next to the issue</b> &mdash; a completed session's card now shows the pull request number right next to the issue it closed, e.g. <code>#66 &rarr; PR 70</code>, instead of just the issue number, so a completion can be matched to the GitHub PR at a glance. Sessions with no PR render exactly as before.</li>
+    <li><b>Parallel test-suite clones no longer clutter the Dock</b> &mdash; running the unit suite used to launch 8-9 full copies of the app, each grabbing a Dock icon and stealing focus. Those clones now run as accessory apps: invisible in the Dock, never activated, same parallel speed.</li>
+    <li><b>Scheduled-run folders and Email dates no longer read the Buddhist calendar</b> &mdash; on a Mac set to a Thai region, scheduled-run directories and Email search result dates were coming out stamped with the Buddhist year (2569) instead of the Gregorian one (2026). They now always render Gregorian years regardless of the Mac's calendar/locale settings.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/StuJLans/lazy-tasks-releases/releases/download/v2.7.15/IndieGent-2.7.15.dmg"
+                sparkle:edSignature="lPOafZEyMuBa0tpolAFTAzelHX8wEMBg/mnvn6JMYQaba7suBG7L9ii0gM7FoKtC5N4U7oLFpDJzvBIzgmxuDg=="
+                length="7267606"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
             <title>Version 2.7.14</title>
             <pubDate>Fri, 28 Aug 2026 08:35:44 +0000</pubDate>
             <sparkle:version>33</sparkle:version>

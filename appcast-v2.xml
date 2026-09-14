@@ -3,6 +3,29 @@
     <channel>
         <title>IndieGent</title>
         <item>
+            <title>Version 2.7.16</title>
+            <pubDate>Mon, 14 Sep 2026 03:50:08 +0000</pubDate>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>2.7.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h2>IndieGent 2.7.16</h2>
+<p><b>A new icon for IndieGent.</b> The Dock icon, menu bar mark, sidebar tile, and onboarding screens now all draw the hub &mdash; the same mark from the site's brand refresh &mdash; in place of the old bars icon.</p>
+<ul>
+    <li><b>A new icon for IndieGent &mdash; the hub mark, everywhere</b> &mdash; the Dock icon, menu bar mark, sidebar tile, lockup, and onboarding screens all draw the hub now, in place of the old bars icon. The menu bar version is redrawn thicker so it stays legible at that size, and the notification pip now sits in the mark's own open corner instead of overlapping it.</li>
+    <li><b>The Agents header's "finished today" no longer resets when you clear the board</b> &mdash; crossing off a finished session (or hitting "Clear finished") used to drop it out of the "N finished today" count along with the row. The count now comes from a permanent completion log that dismissal never touches; the visible list still clears exactly as before.</li>
+    <li><b>Tank's inbox can close a superseded pull request</b> &mdash; a new <code>close_pr</code> action closes a pull request straight from the inbox, never merges it, can leave a comment in the same step, and reports a clean already-closed/merged result instead of an error if you're too late. It can also delete the PR's branch afterward, but only a branch IndieGent created, and never one a session still has checked out.</li>
+    <li><b>IndieGent is now $99, paid once</b> &mdash; the price moved from $19 to $99, still one payment, still no subscription, still two machines and major versions included. Settings &rarr; License now shows the real figure on the buy button.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/StuJLans/lazy-tasks-releases/releases/download/v2.7.16/IndieGent-2.7.16.dmg"
+                sparkle:edSignature="k50F5g2+wfaQGrP1AVjWKPU95VeJyZU9XydjwaHGcZx57cfED6c6VnSy5QIBEIOjRZQcGBuUsn+bkEibv+D4AQ=="
+                length="7082768"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
             <title>Version 2.7.15</title>
             <pubDate>Wed, 09 Sep 2026 03:42:01 +0000</pubDate>
             <sparkle:version>34</sparkle:version>

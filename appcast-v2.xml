@@ -3,6 +3,29 @@
     <channel>
         <title>IndieGent</title>
         <item>
+            <title>Version 2.7.17</title>
+            <pubDate>Sun, 29 Nov 2026 06:09:13 +0000</pubDate>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>2.7.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h2>IndieGent 2.7.17</h2>
+<p><b>A lighter Tank, and safer wrap-ups.</b> Fresh Tank sessions read far less before they start, and a stray issue number in a title or brief can no longer close an issue.</p>
+<ul>
+    <li><b>Tank starts lighter, and can take a project out of the sidebar</b> &mdash; A fresh Tank session reads far less before it does anything: its instructions are under half the size (the long-form detail moved to a reference file Tank reads only when it needs it), and projects with no open issues are listed by name instead of in full. Tank can now also remove a project from the sidebar (<code>remove_project</code>) &mdash; never while the project has work running or waiting on you, and never touching GitHub. Existing Tank folders pick up the new files the next time IndieGent launches.</li>
+    <li><b>A <code>#N</code> in a title no longer closes an issue</b> &mdash; A session only closes an issue when it was started with an explicit link &mdash; from an issue in the app, or Tank's <code>issue</code> field. A <code>#518</code> in a session's title is just text, and so is anything in the task brief: a sentence like "do NOT close #518" used to be copied into the PR body, where GitHub read it as a closing keyword and closed the issue on merge. Wrap-up now defuses those, checks what GitHub says the PR will close, and holds a full-auto merge rather than close an issue the session wasn't linked to. Tank can also send <code>"closeIssue": false</code> next to <code>issue</code> for a session that is one step of a larger issue: the issue is still assigned and the PR says "Part of #N", but it stays open after merge.</li>
+    <li><b>The first session on a brand-new repo can wrap up</b> &mdash; A GitHub repo with no commits has no branch to open a pull request against, so wrap-up on a new project used to fail. IndieGent now creates the base branch first, and the pull request shows all of the session's work.</li>
+    <li><b>Headless sessions no longer show a false "Needs you"</b> &mdash; A headless run has no terminal for you to answer, but a notification from the agent could still mark it "Needs you" with nothing to act on. It now stays running.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/StuJLans/lazy-tasks-releases/releases/download/v2.7.17/IndieGent-2.7.17.dmg"
+                sparkle:edSignature="1n/v2yNEGPZbxV2tR8NazzOoUINXnXxEzhqYUhr1J5zTDmqZvCtzRGFy0DVIOZV23je+bc6UMuY7LfoJ/Ax9BQ=="
+                length="7223822"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
             <title>Version 2.7.16</title>
             <pubDate>Mon, 14 Sep 2026 03:50:08 +0000</pubDate>
             <sparkle:version>35</sparkle:version>

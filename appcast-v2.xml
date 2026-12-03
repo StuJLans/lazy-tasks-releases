@@ -3,6 +3,27 @@
     <channel>
         <title>IndieGent</title>
         <item>
+            <title>Version 2.8.0</title>
+            <pubDate>Thu, 03 Dec 2026 04:01:57 +0000</pubDate>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>2.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h2>IndieGent 2.8.0</h2>
+<p><b>Working hours, and scheduled jobs that can't stall.</b> A new Hours mode opens your Claude windows on your timetable, and a run your Mac slept through no longer stops a scheduled job.</p>
+<ul>
+    <li><b>Working hours: Claude windows that open themselves (#404)</b> &mdash; Claude's allowance comes in five-hour windows that start with your first message, so starting work at 9 puts the resets at 2 and 7 &mdash; and a heavy morning can lock you out until 2. The new <b>Hours</b> mode (the clock on the left, &#8984;5) lets you pick when your day starts and ends; IndieGent then sends one tiny message whenever no window is open between those times, so with a 6am start the windows turn over at 11 and 4, mid-day. Home shows today's windows under the greeting, the clock icon shows the time left in the current one, and every open is logged &mdash; a late or missed one is listed and explained, never hidden. It can wake your Mac two minutes before the start (asks for your password once). Off until you turn it on; Tank can read the windows and set your hours too.</li>
+    <li><b>Scheduled jobs can't stop on their own any more (#403)</b> &mdash; A run your Mac slept through used to wait for you to answer a question, and until you did the job never ran again &mdash; one missed morning could stop a daily job for good. Now a missed run never stops anything: the job is re-armed for its next time straight away, and each job chooses what happens to the missed one &mdash; run it late if you're back within a few hours (the default), skip it, or ask you first. Jobs that were stuck are restarted on first launch, without replaying the backlog. Anything that missed, failed or is waiting on you gets a red count on the Scheduled icon and says what's wrong on its row, and the list is now split into Repeating, Coming up and a folded Done.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/StuJLans/lazy-tasks-releases/releases/download/v2.8.0/IndieGent-2.8.0.dmg"
+                sparkle:edSignature="j2AkFGTDqrgP99U51EKqDXdcbOF8gdOyApLuxKsQz5C4LfTeWOQOc9z3FuxxCiEBlfIbCkNl9PgGXdyGmZ/mDA=="
+                length="7695061"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
             <title>Version 2.7.17</title>
             <pubDate>Sun, 29 Nov 2026 06:09:13 +0000</pubDate>
             <sparkle:version>36</sparkle:version>

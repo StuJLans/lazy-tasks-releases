@@ -3,6 +3,28 @@
     <channel>
         <title>IndieGent</title>
         <item>
+            <title>Version 2.9.0</title>
+            <pubDate>Mon, 07 Dec 2026 02:44:10 +0000</pubDate>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>2.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h2>IndieGent 2.9.0</h2>
+<p><b>A tidier Suggested queue, jobs that start their own sessions, and Tank and Clerk on your phone.</b> Suggested sorts itself, scheduled jobs can act and repeat monthly, and Tank and Clerk now show up in Claude's Remote Control.</p>
+<ul>
+    <li><b>The Suggested queue tidies itself (#409)</b> &mdash; Notes that only tell you something now clear themselves after a week, and a run can give any card its own expiry date. Suggested is split into <b>Needs a decision</b> and <b>For your information</b>, cards older than a week say how old they are, and <b>Dismiss all notes</b> clears the information pile in one click. Tank can now see the queue and dismiss or approve a card for you when you ask.</li>
+    <li><b>Scheduled jobs that act, and a real monthly repeat (#409)</b> &mdash; A scheduled job can be trusted to <b>start its own session</b> (a new checkbox in the schedule editor, off by default): its session proposals start straight away in the background instead of waiting as a card, and the job's row says "starts its own session". Schedules can now repeat <b>monthly</b> on a chosen day and time; the 31st means month end, and a monthly job found a few days late still runs.</li>
+    <li><b>Tank and Clerk start with Remote Control (#411, #412)</b> &mdash; Open Tank or Clerk and it now appears straight away in the Code list of the Claude phone or iPad app and on claude.ai/code, named like "Tank 07Dec-0915" or "Clerk 07Dec-0915", so you can leave your Mac and keep steering both. Switch it off in Settings under "Start Tank and Clerk with Remote Control".</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/StuJLans/lazy-tasks-releases/releases/download/v2.9.0/IndieGent-2.9.0.dmg"
+                sparkle:edSignature="yXYAfK8EZoveVyuBVsEJsjCBE4A5Bw06nvb1ri5KMqT0TrYcV+njDUgmQaFhZV0c98edyTPdg6EEH2zvPm/6CQ=="
+                length="7670766"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
             <title>Version 2.8.0</title>
             <pubDate>Thu, 03 Dec 2026 04:01:57 +0000</pubDate>
             <sparkle:version>37</sparkle:version>

@@ -3,6 +3,26 @@
     <channel>
         <title>IndieGent</title>
         <item>
+            <title>Version 2.9.1</title>
+            <pubDate>Tue, 08 Dec 2026 02:25:43 +0000</pubDate>
+            <sparkle:version>39</sparkle:version>
+            <sparkle:shortVersionString>2.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h2>IndieGent 2.9.1</h2>
+<p><b>Terminal sessions are no longer shown as failed when their window opened.</b> A fix for sessions that were working normally but that IndieGent had stopped tracking.</p>
+<ul>
+    <li><b>Terminal sessions no longer show as failed when their window opened (#416)</b> &mdash; A Terminal quirk could make IndieGent report a terminal session as failed seconds after starting it, even though the window opened and the agent was working — and the app then stopped tracking it, so it never wrapped up. The app now checks whether the session really started before calling it failed, and picks up any session it wrongly dropped the next time it launches. Tank's <code>"headless": true</code> on <code>approve_suggestion</code> is now honoured for cards that carry their own actions too.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/StuJLans/lazy-tasks-releases/releases/download/v2.9.1/IndieGent-2.9.1.dmg"
+                sparkle:edSignature="XQgYDKHyWMribNvShIGAhZYxPLNclInc859gn5IcweKz73jZhU+ftawqv4T/TOSQIFlCuP5NZNFlAaUbK7HiDA=="
+                length="7688702"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
             <title>Version 2.9.0</title>
             <pubDate>Mon, 07 Dec 2026 02:44:10 +0000</pubDate>
             <sparkle:version>38</sparkle:version>
